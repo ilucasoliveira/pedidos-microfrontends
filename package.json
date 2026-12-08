@@ -1,0 +1,19 @@
+{
+  "name": "mesa-de-casa",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n container,cardapio,pedido \"npm run dev -w container\" \"npm run dev -w cardapio\" \"npm run dev -w pedido\""
+  },
+  "devDependencies": {
+    "@module-federation/nextjs-mf": "8.7.10",
+    "concurrently": "^9",
+    "cross-env": "^7",
+    "webpack": "5.94.0"
+  },
+  "overrides": {
+    "enhanced-resolve": "5.18.1"
+  }
+}
